@@ -1,0 +1,8 @@
+$meta
+  title = Fieldnote — Visual Vocabulary
+  description = Turn photos and magazine pages into interactive vocabulary lessons.
+  header
+    mode = minimal
+
+generateText = {import:ai-text-plugin}
+kv = {import:kv-plugin}
